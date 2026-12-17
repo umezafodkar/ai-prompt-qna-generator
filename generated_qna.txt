@@ -1,0 +1,16 @@
+
+=== Topic: tech youtube script ===
+Q1: What is the primary purpose of the "hook" in the first 15 seconds of a tech YouTube script?
+A1: To immediately grab the viewer's attention, state the core value or problem the video solves, and prevent them from clicking away.
+
+Q2: Why is balancing technical accuracy with accessibility crucial for a tech script?
+A2: Because the audience ranges from beginners to experts; using overly dense jargon alienates casual viewers, while oversimplifying frustrates tech enthusiasts.
+
+Q3: What is the recommended structure for presenting a product review within a tech script?
+A3: Start with a summary verdict, followed by design and build quality, performance benchmarks, real-world usage pros and cons, and a final purchasing recommendation.
+
+Q4: How can a creator visually indicate script cues and b-roll placement while writing?
+A4: By using brackets, capital letters, or a distinct font color (e.g., `[INSERT B-ROLL: close-up of port selection]`) to separate spoken dialogue from visual instructions.
+
+Q5: Why is a strong Call to Action (CTA) placed near the end of a tech script important?
+A5: It directs viewer engagement—such as subscribing, commenting on a specific tech question, or checking an affiliate link—while their interest is still high.
